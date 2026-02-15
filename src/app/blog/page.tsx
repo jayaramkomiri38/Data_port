@@ -2,8 +2,8 @@ import BlogCard from '@/components/blog-card';
 import { blogPosts } from '@/lib/data';
 
 export const metadata = {
-  title: "Blog | DataViz Folio",
-  description: "Thoughts and articles on data engineering, technology, and career development.",
+  title: "Blog | Jasmine Kaur",
+  description: "Thoughts and articles on cloud data architecture, technology, and strategy.",
 };
 
 const BlogPage = () => {
@@ -16,7 +16,7 @@ const BlogPage = () => {
               From the Blog
             </h1>
             <p className="mt-4 text-lg text-muted-foreground">
-              My thoughts on data engineering, technology, and more.
+              My thoughts on data architecture, technology, and more.
             </p>
           </div>
           <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">

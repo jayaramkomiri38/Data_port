@@ -3,6 +3,6 @@ import React from 'react';
 
 export const Logo = ({ className }: { className?: string }) => (
   <div className={cn('font-headline text-xl font-bold tracking-tight', className)}>
-    DataViz<span className="text-primary">Folio</span>
+    Cloud<span className="text-primary">Data</span>
   </div>
 );

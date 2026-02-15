@@ -23,7 +23,7 @@ export async function generateMetadata({ params }: Props) {
   }
 
   return {
-    title: `${post.title} | DataViz Folio`,
+    title: `${post.title} | Jasmine Kaur`,
     description: post.excerpt,
   };
 }
@@ -69,7 +69,7 @@ const BlogPostPage = ({ params }: Props) => {
 
       <div className="container mx-auto max-w-3xl px-4 py-12">
         <div
-          className="prose prose-lg max-w-none dark:prose-invert prose-headings:font-headline prose-headings:text-primary prose-a:text-accent prose-a:transition-colors hover:prose-a:text-primary"
+          className="prose prose-lg max-w-none dark:prose-invert prose-p:text-foreground/80 prose-headings:font-headline prose-headings:text-primary prose-a:text-accent prose-a:transition-colors hover:prose-a:text-primary"
           dangerouslySetInnerHTML={{ __html: post.content }}
         />
       </div>
